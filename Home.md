@@ -10,10 +10,10 @@ To install go to Obsidian:
 ## Contents
 1. [Basic Usage of Reference Map](#basic-usage-of-reference-map)
 2. [Settings and Descriptions](#settings-and-descriptions)
-    - [Integrating with Zotero](#integrating-with-zotero)
-    - [Metadata Templates](#metadata-templates)
-3. [Visual Customizations](#visual-customizations)
-4.  [A Workflow Using Obsidian Graph View](#a-workflow-using-obsidian-graph-view)
+3. [Integrating with Zotero](#integrating-with-zotero)
+4. [Metadata Templates](#metadata-templates)
+5. [Visual Customizations](#visual-customizations)
+6. [A Workflow Using Obsidian Graph View](#a-workflow-using-obsidian-graph-view)
 
 ## Basic Usage of Reference Map
 content upcoming
@@ -21,10 +21,10 @@ content upcoming
 ## Settings and Descriptions
 content upcoming
 
-### Integrating with Zotero
+## Integrating with Zotero
 content upcoming
 
-### Metadata Templates
+## Metadata Templates
 content upcoming
 
 ## Visual Customizations
