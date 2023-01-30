@@ -66,13 +66,33 @@ In the default view every text does something when you click on it. For example,
 
 When you click on button (5) or (6) you will see a list of references or citations as shown below:
 
-![orm_ref_cite](./images/orm_ref_cite.png)
+<img src="./images/orm_ref_cite.png" width="500">
 
 Button 5 reveals a searchable and sortable list of reference of the paper(cited papers). Button 6 reveals a searchable and sortable list of citations of the paper(citing papers)
 
 The search looks for metadata of all the listed papers, which includes titles, authors, abstract, etc. The search is case insensitive and the search term can be a substring of the metadata. For example, if you search for `attention` it will return all the papers that have the word `attention` in their metadata.
 
 The default sort order is the most recent publication. You can change the sort order in the settings tab of the plugin. Toggle On the `Sorting References and Citations` and choose a preferred sort order.
+
+### Adding a Dynamic Reference
+
+Dynamic references are references that are created by search keywords. One can provide search keywords using the filename of the markdown file or using the front matter keyword.
+
+By default This feature is disabled and can be enabled by **toggling ON** the `Search References Using File Name` or `Search References Using Frontmatter` setting in the plugin settings. Currently the plugin allows up to 10 results per search(the default value is 3 results per search).
+
+This is a dynamic reference list since search result might vary each time you load the same markdown file sine there could be new entries in the database with more accurate matches to the search keywords.
+
+For the frontmatter search you can use the following pattern:
+```
+---
+keywords: autoencoders, machine learning
+---
+```
+`keywords` is the default keyword for the frontmatter search. You can change the keyword in the plugin settings in the `Search References Using Frontmatter` section.
+
+![orm_dynamic_list](./images/orm_dynamic_list.png)
+
+Index Cards 1,2 and 3 are result of the frontmatter keyword search. 
 
 ## Settings and Descriptions
 
