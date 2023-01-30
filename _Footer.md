@@ -1,0 +1,1 @@
+[Home](https://github.com/anoopkcn/obsidian-reference-map/wiki)
