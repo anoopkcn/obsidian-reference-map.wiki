@@ -10,12 +10,12 @@ To install go to Obsidian:
 After installation enable the plugin.
 
 ## Contents
-1. [Basic Usage of Reference Map](#Basic-Usage-of-Reference-Map)
-2. [Settings and Descriptions](#Settings-and-Descriptions)
-3. [Integrating with Zotero](#Integrating-with-Zotero)
-4. [Metadata Templates](#Metadata-Templates)
-5. [Visual Customizations](#Visual-Customizations)
-6. [A Workflow Using Obsidian Graph View](#A-Workflow-Using-Obsidian-Graph-View)
+1. [Basic Usage of Reference Map](#basic-usage-of-reference-map)
+2. [Settings and Descriptions](#settings-and-descriptions)
+3. [Integrating with Zotero](#integrating-with-zotero)
+4. [Metadata Templates](#metadata-templates)
+5. [Visual Customizations](#visual-customizations)
+6. [A Workflow Using Obsidian Graph View](#a-workflow-using-obsidian-graph-view)
 
 ## Basic Usage of Reference Map
 If you enable the plugin you would see a scroll icon in the Obsidian ribbon panel. Clicking on it would open the Reference Map sidebar. The sidebar would be empty at first. You can add references to the sidebar by using the following methods:
@@ -64,6 +64,15 @@ In the default view every text does something when you click on it. For example,
 
 *Batch operations are exclusive to Index Cards*
 
+When you click on button (5) or (6) you will see a list of references or citations as shown below:
+
+![orm_ref_cite](./images/orm_ref_cite.png)
+
+Button 5 reveals a searchable and sortable list of reference of the paper(cited papers). Button 6 reveals a searchable and sortable list of citations of the paper(citing papers)
+
+The search looks for metadata of all the listed papers, which includes titles, authors, abstract, etc. The search is case insensitive and the search term can be a substring of the metadata. For example, if you search for `attention` it will return all the papers that have the word `attention` in their metadata.
+
+The default sort order is the most recent publication. You can change the sort order in the settings tab of the plugin. Toggle On the `Sorting References and Citations` and choose a preferred sort order.
 
 ## Settings and Descriptions
 
