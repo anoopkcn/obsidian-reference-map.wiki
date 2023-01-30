@@ -40,7 +40,7 @@ With the exception of `@<citekey>` pattern every other ID type should work out o
 
 Once you add a few ID's to your markdown page you will see the cards appear on the side bar as follows:
 
-![orm-wiki-index_cards](./images/orm_wiki_index_cards.png)
+![orm-wiki-index_cards](https://raw.githubusercontent.com/anoopkcn/obsidian-reference-map/master/images/wiki_orm_wiki_index_cards.png)
 
 These are called **Index Cards**. These cards correspond to DOI's `10.1017/9781108955652.006` and `10.1016/S0006-3495(99)77153-5`
 In the default view every text does something when you click on it. For example, clicking on the title of the card would open the reference in SemanticScholar. The following table shows the functionality of each of the text elements and buttons from 1-6
@@ -66,7 +66,7 @@ In the default view every text does something when you click on it. For example,
 
 When you click on button (5) or (6) you will see a list of references or citations as shown below:
 
-<img src="./images/orm_ref_cite.png" width="500">
+<img src="https://raw.githubusercontent.com/anoopkcn/obsidian-reference-map/master/images/wiki_orm_ref_cite.png" width="500">
 
 Button 5 reveals a searchable and sortable list of reference of the paper(cited papers). Button 6 reveals a searchable and sortable list of citations of the paper(citing papers)
 
@@ -90,7 +90,7 @@ keywords: autoencoders, machine learning
 ```
 `keywords` is the default keyword for the frontmatter search. You can change the keyword in the plugin settings in the `Search References Using Frontmatter` section.
 
-![orm_dynamic_list](./images/orm_dynamic_list.png)
+![orm_dynamic_list](https://raw.githubusercontent.com/anoopkcn/obsidian-reference-map/master/images/wiki_orm_dynamic_list.png)
 
 Index Cards 1,2 and 3 are result of the frontmatter keyword search. 
 
