@@ -94,7 +94,7 @@ keywords: autoencoders, machine learning
 
 Index Cards 1,2 and 3 are result of the frontmatter keyword search. 
 
-For more details on the plugin checkout the following sections:
+## More Details:
 
 **Settings and descriptions of the plugin in the [Basic Settings and Descriptions](https://github.com/anoopkcn/obsidian-reference-map/wiki/basic-settings-and-descriptions) section**
 
