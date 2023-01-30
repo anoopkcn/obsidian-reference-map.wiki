@@ -8,9 +8,27 @@ To install go to Obsidian:
 **Settings → Community Plugins → Browse → Search for "Reference Map"**
 
 ## Contents
-- [01 Basic Usage of Reference Map](https://github.com/anoopkcn/obsidian-reference-map/wiki/01-Basic-Usage-of-Reference-Map)
-- [02 Visual Customizations](https://github.com/anoopkcn/obsidian-reference-map/wiki/02-Visual-Customizations)
-- [03 Settings and Descriptions](https://github.com/anoopkcn/obsidian-reference-map/wiki/03-Settings-and-Descriptions)
-- [04 Integrating with Zotero](https://github.com/anoopkcn/obsidian-reference-map/wiki/04-Integrating-with-Zotero)
-- [05 Metadata Templates](https://github.com/anoopkcn/obsidian-reference-map/wiki/05-Metadata-Templates)
-- [06 A Workflow Using Obsidian Graph View](https://github.com/anoopkcn/obsidian-reference-map/wiki/06-A-Workflow-Using-Obsidian-Graph-View)
+- [Basic Usage of Reference Map](#Basic-Usage-of-Reference-Map)
+- [Visual Customizations](#Visual-Customizations)
+- [Settings and Descriptions](#Settings-and-Descriptions)
+- [Integrating with Zotero](#Integrating-with-Zotero)
+- [Metadata Templates](#Metadata-Templates)
+- [A Workflow Using Obsidian Graph View](#A-Workflow-Using-Obsidian-Graph-View)
+
+## Basic Usage of Reference Map
+content upcoming
+
+## Visual Customizations
+content upcoming
+
+## Settings and Descriptions
+content upcoming
+
+## Integrating with Zotero
+content upcoming
+
+## Metadata Templates
+content upcoming
+
+## A Workflow Using Obsidian Graph View
+content upcoming
