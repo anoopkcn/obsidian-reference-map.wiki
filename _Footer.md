@@ -1,1 +1,1 @@
-[Home](https://github.com/anoopkcn/obsidian-reference-map/wiki)
+[Wiki Home](https://github.com/anoopkcn/obsidian-reference-map/wiki)
