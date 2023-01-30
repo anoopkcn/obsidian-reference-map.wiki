@@ -26,7 +26,7 @@ Static references are references that are created by detecting an ID from the cu
 | ID Syntax | Description | Example |
 | --- | --- | --- |
 `DOI:<doi>` | A [Digital Object Identifier](http://doi.org/). |`10.1017/9781108955652.006` or `DOI:10.1017/9781108955652.006`
-`@<citekey>`| [Zotero](https://www.zotero.org/) citekey* |`@smith2019attention`
+`@<citekey>`| [Zotero](https://www.zotero.org/) citekey(Default=OFF)* |`@smith2019attention`
 `ARXIV:<id>`| [arXiv.org](https://arxiv.org/)|`ARXIV:2106.15928`
 `MAG:<id>` | Microsoft Academic Graph|`MAG:112218234`
 `PMID:<id>`| PubMed/Medline|`PMID:19872477`
