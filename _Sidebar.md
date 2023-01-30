@@ -1,6 +1,0 @@
-### [Basic Usage of Reference Map](#Basic-Usage-of-Reference-Map)
-### [Settings and Descriptions](#Settings-and-Descriptions)
-### [Integrating with Zotero](#Integrating-with-Zotero)
-### [Metadata Templates](#Metadata-Templates)
-### [Visual Customizations](#Visual-Customizations)
-### [A Workflow Using Obsidian Graph View](#A-Workflow-Using-Obsidian-Graph-View)
