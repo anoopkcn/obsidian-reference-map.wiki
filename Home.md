@@ -11,7 +11,7 @@ After installation enable the plugin.
 
 ## Contents
 1. [Basic Usage of Reference Map](#basic-usage-of-reference-map)
-2. [Settings and Descriptions](#settings-and-descriptions)
+2. [Basic Settings and Descriptions](#basic-settings-and-descriptions)
 3. [Integrating with Zotero](#integrating-with-zotero)
 4. [Metadata Templates](#metadata-templates)
 5. [Visual Customizations](#visual-customizations)
@@ -36,7 +36,7 @@ Static references are references that are created by detecting an ID from the cu
 
 With the exception of `@<citekey>` pattern every other ID type should work out of the box, i.e without additional settings. 
 
-*For `@<citekey>` pattern you need to enable(toggle ON) the `Get References Using CiteKey` setting in the plugin settings.
+*For `@<citekey>` pattern you need to enable(toggle ON) the `Get References Using CiteKey` setting in the plugin settings. For detailed setup documentation checkout the [Integrating with Zotero](https://github.com/anoopkcn/obsidian-reference-map/wiki/integrating-with-zotero) section
 
 Once you add a few ID's to your markdown page you will see the cards appear on the side bar as follows:
 
