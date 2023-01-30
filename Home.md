@@ -9,13 +9,13 @@ To install go to Obsidian:
 
 After installation enable the plugin.
 
-## Contents
-1. [Basic Usage of Reference Map](#basic-usage-of-reference-map)
-2. [Basic Settings and Descriptions](#basic-settings-and-descriptions)
-3. [Integrating with Zotero](#integrating-with-zotero)
-4. [Metadata Templates](#metadata-templates)
-5. [Visual Customizations](#visual-customizations)
-6. [A Workflow Using Obsidian Graph View](#a-workflow-using-obsidian-graph-view)
+## Sections
+- [Basic Usage of Reference Map](#basic-usage-of-reference-map)
+- [Basic Settings and Descriptions](https://github.com/anoopkcn/obsidian-reference-map/wiki/basic-settings-and-descriptions)
+- [Integrating with Zotero](https://github.com/anoopkcn/obsidian-reference-map/wiki/integrating-with-zotero)
+- [Metadata Templates](https://github.com/anoopkcn/obsidian-reference-map/wiki/metadata-templates)
+- [Visual Customizations](https://github.com/anoopkcn/obsidian-reference-map/wiki/visual-customizations)
+- [Sample Workflow Using Obsidian Graph View](https://github.com/anoopkcn/obsidian-reference-map/wiki/sample-workflow-using-obsidian-graph-view)
 
 ## Basic Usage of Reference Map
 If you enable the plugin you would see a scroll icon in the Obsidian ribbon panel. Clicking on it would open the Reference Map sidebar. The sidebar would be empty at first. You can add references to the sidebar by using the following methods:
@@ -94,17 +94,17 @@ keywords: autoencoders, machine learning
 
 Index Cards 1,2 and 3 are result of the frontmatter keyword search. 
 
-## Settings and Descriptions
+For more details on the plugin checkout the following sections:
+
+**Settings and descriptions of the plugin in the [Basic Settings and Descriptions](https://github.com/anoopkcn/obsidian-reference-map/wiki/basic-settings-and-descriptions) section**
+
+**Detailed setup documentation for [Integrating with Zotero](https://github.com/anoopkcn/obsidian-reference-map/wiki/integrating-with-zotero) section**
+
+**Possible template variables and button customization in the [Metadata Templates](https://github.com/anoopkcn/obsidian-reference-map/wiki/metadata-templates) section**
 
 
-## Integrating with Zotero
-content upcoming
+**documentation regarding the customizing the look and feel of the Reference map view in the [Visual Customizations](https://github.com/anoopkcn/obsidian-reference-map/wiki/visual-customizations) section**
 
-## Metadata Templates
-content upcoming
 
-## Visual Customizations
-content upcoming
+**A sample workflow using the plugin in documented in the [Sample Workflow Using Obsidian Graph View](https://github.com/anoopkcn/obsidian-reference-map/wiki/sample-workflow-using-obsidian-graph-view) section**
 
-## A Workflow Using Obsidian Graph View
-content upcoming
