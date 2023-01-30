@@ -1,1 +1,6 @@
-Section links
+1. [Basic Usage of Reference Map](#basic-usage-of-reference-map)
+2. [Settings and Descriptions](#settings-and-descriptions)
+    - [Integrating with Zotero](#integrating-with-zotero)
+    - [Metadata Templates](#metadata-templates)
+3. [Visual Customizations](#visual-customizations)
+4.  [A Workflow Using Obsidian Graph View](#a-workflow-using-obsidian-graph-view)
