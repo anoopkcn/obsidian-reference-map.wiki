@@ -7,6 +7,8 @@ To install go to Obsidian:
 
 **Settings → Community Plugins → Browse → Search for "Reference Map"**
 
+After installation enable the plugin.
+
 ## Contents
 1. [Basic Usage of Reference Map](#Basic-Usage-of-Reference-Map)
 2. [Settings and Descriptions](#Settings-and-Descriptions)
@@ -16,10 +18,55 @@ To install go to Obsidian:
 6. [A Workflow Using Obsidian Graph View](#A-Workflow-Using-Obsidian-Graph-View)
 
 ## Basic Usage of Reference Map
-content upcoming
+If you enable the plugin you would see a scroll icon in the Obsidian ribbon panel. Clicking on it would open the Reference Map sidebar. The sidebar would be empty at first. You can add references to the sidebar by using the following methods:
+
+### Adding a Static Reference
+Static references are references that are created by detecting an ID from the current active markdown page in Obsidian. The plugin currently supports the following IDs:
+
+| ID Syntax | Description | Example |
+| --- | --- | --- |
+`DOI:<doi>` | A [Digital Object Identifier](http://doi.org/). |`DOI:10.18653/v1/N18-3011` or `10.18653/v1/N18-3011v1`
+`@<citekey>`| [Zotero](https://www.zotero.org/) citekey* |`@smith2019attention`
+`ARXIV:<id>`| [arXiv.org](https://arxiv.org/)|`ARXIV:2106.15928`
+`MAG:<id>` | Microsoft Academic Graph|`MAG:112218234`
+`PMID:<id>`| PubMed/Medline|`PMID:19872477`
+`PMCID:<id>`| PubMed Central|`PMCID:2323736`
+`URL:<url>`| URL from sites|`URL:https://arxiv.org/abs/2003.05991`
+`CorpusId:<id>` | Semantic Scholar numerical ID|`CorpusId:215416146`
+
+With the exception of `@<citekey>` pattern every other ID type should work out of the box, i.e without additional settings. 
+
+*For `@<citekey>` pattern you need to enable(toggle ON) the `Get References Using CiteKey` setting in the plugin settings.
+
+Once you add a few ID's to your markdown page you will see the cards appear on the side bar as follows:
+
+![orm-wiki-index_cards](./images/orm_wiki_index_cards.png)
+
+These are called **Index Cards**. 
+In the default view every text does something when you click on it. For example, clicking on the title of the card would open the reference in SemanticScholar. The following table shows the functionality of each of the text elements and buttons from 1-6
+
+|Button| Section | Description | On Click |
+|---| --- | --- | --- |
+|text| Title | Title of the paper | Open the paper in [Semantic Scholar](https://www.semanticscholar.org/) |
+|| Abstract | Abstract of the paper (Default=OFF) | -  |
+|text| Authors | Authors of the paper | Open the author's details in [Semantic Scholar](https://www.semanticscholar.org/) |
+|| Year | Year of publication | -  |
+|text| citekey | Pandoc citekey (Default=OFF)  | Open reference in the Zotero Library
+|(1)| Metadata copy | User defined format of metadata. Default=`bibtex` of the paper | Copy the `<bibtex>` to the clipboard (If Batch copy is enabled it will copy `<bibtex>` for all the cited paper) |
+|(2)| Metadata copy | User defined format of metadata Default=Formatted `metadata` details | Copy the `<metadata>` to the clipboard (If Batch copy is enabled it will copy `<metadata>` for all the cited paper) |
+|(3)| Metadata copy | User defined format of metadata. Default=Reference title as `wikilink` (Default=OFF)  | Copy the `<wikilink>` to the clipboard (If Batch copy is enabled it will copy `<wikilink>` for all the cited paper) |
+|(4)| PDF | Open Access PDF of the paper | Open the [Open Access](https://de.wikipedia.org/wiki/Open_Access) PDF of the paper if it is present for a reference |
+|(5)| Reference count | Number of references | Open a searchable list of all cited papers (References) |
+|(6)| Citation count | Number of citations | Open a searchable list of all citing papers (Citations) |
+|| Influential citation count  | [Number of influential citations](https://www.semanticscholar.org/paper/Identifying-Meaningful-Citations-Valenzuela-Ha/1c7be3fc28296a97607d426f9168ad4836407e4b) (Default=OFF) | - |
+
+*You can customize the content of metadata buttons(1,2,3) according to your workflow, possible variables for the metadata template for the buttons copy/create contents are listed in the settings tab*
+
+*Batch operations are exclusive to Index Cards*
+
 
 ## Settings and Descriptions
-content upcoming
+
 
 ## Integrating with Zotero
 content upcoming
