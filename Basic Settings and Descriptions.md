@@ -29,7 +29,7 @@ Settings are located at **Open Settings → Community plugins → Reference Map*
     - **Sort By** - Sort by `year`, `referenceCount`,  `citationCount` and `influentialCitationCount`. 
     - **Sort Order** - Sort in `Ascending` or `Descending` order
 
-- **Standardize BibTeX** - By default the bibtex type is an array of listed types. By standardizing it you restrict it to one of possible 15 types. The metadata variable `{{bibtex}}` will also be standardized. The types are listed bellow: 
+- **Standardize BibTeX** - By default the bibtex type is an array of listed types. By standardizing it you restrict it to one of possible 14 types. The metadata variable `{{bibtex}}` will also be standardized. The types are listed bellow: 
     - `article`
     - `book`
     - `booklet`
@@ -44,4 +44,3 @@ Settings are located at **Open Settings → Community plugins → Reference Map*
     - `proceedings`
     - `techreport`
     - `unpublished`
-    - `misc`
