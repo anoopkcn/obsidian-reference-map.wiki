@@ -1,5 +1,3 @@
-# Basic Settings and Descriptions
-
 Settings are located at **Open Settings → Community plugins → Reference Map**
 
 ## Basic Plugin Settings
