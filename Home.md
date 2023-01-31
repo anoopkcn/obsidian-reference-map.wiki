@@ -103,7 +103,7 @@ Index Cards 1,2 and 3 are result of the frontmatter keyword search.
 **Possible template variables and button customization in the [Metadata Templates](https://github.com/anoopkcn/obsidian-reference-map/wiki/metadata-templates) section**
 
 
-**documentation regarding the customizing the look and feel of the Reference map view in the [Visual Customizations](https://github.com/anoopkcn/obsidian-reference-map/wiki/visual-customizations) section**
+**Customizing the look and feel of the Reference map view in the [Visual Customizations](https://github.com/anoopkcn/obsidian-reference-map/wiki/visual-customizations) section**
 
 
 **A sample workflow using the plugin in documented in the [Sample Workflow Using Obsidian Graph View](https://github.com/anoopkcn/obsidian-reference-map/wiki/sample-workflow-using-obsidian-graph-view) section**
