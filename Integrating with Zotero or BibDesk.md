@@ -28,8 +28,6 @@ If you want to explicity export the library, you can do it by following the step
 
 You have to put the exported `.bib` file somewhere in your vault.
 
-
-
 ## Configure Reference Map Plugin
 ![ORM Settings](https://raw.githubusercontent.com/anoopkcn/obsidian-reference-map/master/images/wiki_orm_zotero_settings_v2.png)
 1. Open Settings → Community plugins → Reference Map
