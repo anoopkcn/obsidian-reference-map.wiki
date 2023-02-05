@@ -12,7 +12,7 @@ After installation enable the plugin.
 ## Sections
 - [Basic Usage of Reference Map](#basic-usage-of-reference-map)
 - [Basic Settings and Descriptions](https://github.com/anoopkcn/obsidian-reference-map/wiki/basic-settings-and-descriptions)
-- [Integrating with Zotero](https://github.com/anoopkcn/obsidian-reference-map/wiki/integrating-with-zotero)
+- [Integrating with Zotero or BibDesk](https://github.com/anoopkcn/obsidian-reference-map/wiki/integrating-with-zotero-or-bibdesk)
 - [Metadata Templates](https://github.com/anoopkcn/obsidian-reference-map/wiki/metadata-templates)
 - [Visual Customizations](https://github.com/anoopkcn/obsidian-reference-map/wiki/visual-customizations)
 - [Sample Workflow Using Obsidian Graph View](https://github.com/anoopkcn/obsidian-reference-map/wiki/sample-workflow-using-obsidian-graph-view)
@@ -36,7 +36,7 @@ Static references are references that are created by detecting an ID from the cu
 
 With the exception of `@<citekey>` pattern every other ID type should work out of the box, i.e without additional settings. 
 
-*For `@<citekey>` pattern you need to enable(toggle ON) the `Get References Using CiteKey` setting in the plugin settings. For detailed setup documentation checkout the [Integrating with Zotero](https://github.com/anoopkcn/obsidian-reference-map/wiki/integrating-with-zotero) section
+*For `@<citekey>` pattern you need to enable(toggle ON) the `Get References Using CiteKey` setting in the plugin settings. For detailed setup documentation checkout the [Integrating with Zotero](https://github.com/anoopkcn/obsidian-reference-map/wiki/integrating-with-zotero-or-bibdesk) section
 
 Once you add a few ID's to your markdown page you will see the cards appear on the side bar as follows:
 
