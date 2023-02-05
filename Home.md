@@ -98,7 +98,7 @@ Index Cards 1,2 and 3 are result of the frontmatter keyword search.
 
 **Settings and descriptions of the plugin in the [Basic Settings and Descriptions](https://github.com/anoopkcn/obsidian-reference-map/wiki/basic-settings-and-descriptions) section**
 
-**Detailed setup documentation for [Integrating with Zotero](https://github.com/anoopkcn/obsidian-reference-map/wiki/integrating-with-zotero) section**
+**Detailed setup documentation for [Integrating with Zotero or bibDesk](https://github.com/anoopkcn/obsidian-reference-map/wiki/integrating-with-zotero-or-bibdesk) section**
 
 **Possible template variables and button customization in the [Metadata Templates](https://github.com/anoopkcn/obsidian-reference-map/wiki/metadata-templates) section**
 
