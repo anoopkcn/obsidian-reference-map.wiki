@@ -16,6 +16,7 @@ After installation enable the plugin.
 - [Metadata Templates](https://github.com/anoopkcn/obsidian-reference-map/wiki/metadata-templates)
 - [Visual Customizations](https://github.com/anoopkcn/obsidian-reference-map/wiki/visual-customizations)
 - [Sample Workflow Using Obsidian Graph View](https://github.com/anoopkcn/obsidian-reference-map/wiki/sample-workflow-using-obsidian-graph-view)
+- [FAQ](https://github.com/anoopkcn/obsidian-reference-map/wiki/FAQ)
 
 ## Basic Usage of Reference Map
 If you enable the plugin you would see a scroll icon in the Obsidian ribbon panel. Clicking on it would open the Reference Map sidebar. The sidebar would be empty at first. You can add references to the sidebar by using the following methods:
@@ -107,4 +108,6 @@ Index Cards 1,2 and 3 are result of the frontmatter keyword search.
 
 
 **A sample workflow using the plugin in documented in the [Sample Workflow Using Obsidian Graph View](https://github.com/anoopkcn/obsidian-reference-map/wiki/sample-workflow-using-obsidian-graph-view) section**
+
+**Commonly asked questions in the [FAQ](https://github.com/anoopkcn/obsidian-reference-map/wiki/FAQ) section**
 
