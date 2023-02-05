@@ -15,6 +15,10 @@ You have to put the exported `.json` or `.bib` file somewhere in your vault.
 If you don't have the `Better Bibtex` plugin installed, you can export the `CSL JSON` or `BibTeX` file from Zotero. Since this option doesn't have the `keep updated` option, you have to export the file again when you add new references to your library.
 
 ## Export BibDesk Library as BibTex file
+BibDesk saves library as a `.bib` file by default. So you don't have to do anything special to export the library.
+
+If you want to explicity export the library, you can do it by following the steps below.
+
 1. Open BibDesk
 2. Select the library you want to export
 3. Click on `File` → `Export...`
@@ -23,6 +27,7 @@ If you don't have the `Better Bibtex` plugin installed, you can export the `CSL 
 5. Click on `Save`
 
 You have to put the exported `.bib` file somewhere in your vault.
+
 
 
 ## Configure Reference Map Plugin
