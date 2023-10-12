@@ -1,17 +1,24 @@
 ![reference-map](https://raw.githubusercontent.com/anoopkcn/obsidian-reference-map/master/images/reference-map.png)
 
 # Welcome to Reference Map
-Reference Map is a plugin for [Obsidian](https://obsidian.md/) that helps you to manage and discover your references and citations. It provides a sidebar view to manage cited and citing references of your bibliography. It can be used to create a reference map for a paper or a project.
+Reference Map is a plugin for [Obsidian](https://obsidian.md/) that helps you manage and create/discover references and citations. It provides a sidebar view to manage cited/citing references of your bibliography. You can use it to create a reference map for a paper(s). You can also quickly look up published documents related to a subject using the search functionality.
+
+## Installation
 
 To install go to Obsidian: 
 
 **Settings → Community Plugins → Browse → Search for "Reference Map"**
 
-After installation enable the plugin.
+After installation **enable the plugin**.
 
-## Sections
-- [Basic Usage of Reference Map](#basic-usage-of-reference-map)
-- [Reference Map Search](https://github.com/anoopkcn/obsidian-reference-map/wiki/reference-map-search)
+## Main features:
+
+- **Reference Map View** - View details of your references in the current document.
+- **Reference Map Search** - Search for references using keywords or DOI to create or insert details of the reference.
+
+## Documentation
+- [Basic Usage of Reference Map View](#basic-usage-of-reference-map-view) [Current Page]
+- [Basic Usage Reference Map Search](https://github.com/anoopkcn/obsidian-reference-map/wiki/reference-map-search)
 - [Basic Settings and Descriptions](https://github.com/anoopkcn/obsidian-reference-map/wiki/basic-settings-and-descriptions)
 - [Integrating with Zotero or BibDesk](https://github.com/anoopkcn/obsidian-reference-map/wiki/integrating-with-zotero-or-bibdesk)
 - [Metadata Templates](https://github.com/anoopkcn/obsidian-reference-map/wiki/metadata-templates)
@@ -19,7 +26,7 @@ After installation enable the plugin.
 - [Sample Workflow Using Obsidian Graph View](https://github.com/anoopkcn/obsidian-reference-map/wiki/sample-workflow-using-obsidian-graph-view)
 - [FAQ](https://github.com/anoopkcn/obsidian-reference-map/wiki/FAQ)
 
-## Basic Usage of Reference Map
+## Basic Usage of Reference Map View
 If you enable the plugin you would see a scroll icon in the Obsidian ribbon panel. Clicking on it would open the Reference Map sidebar. The sidebar would be empty at first. You can add references to the sidebar by using the following methods:
 
 ### Adding a Static Reference
@@ -96,7 +103,8 @@ keywords: autoencoders, machine learning
 
 Index Cards 1,2 and 3 are result of the frontmatter keyword search. 
 
-## More Details
+## Additional Documentation
+**Search functionality and its descriptions in the [Basic Usage Reference Map Search](https://github.com/anoopkcn/obsidian-reference-map/wiki/reference-map-search) section**
 
 **Settings and descriptions of the plugin in the [Basic Settings and Descriptions](https://github.com/anoopkcn/obsidian-reference-map/wiki/basic-settings-and-descriptions) section**
 
