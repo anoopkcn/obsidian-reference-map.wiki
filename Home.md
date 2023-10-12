@@ -11,6 +11,7 @@ After installation enable the plugin.
 
 ## Sections
 - [Basic Usage of Reference Map](#basic-usage-of-reference-map)
+- [Reference Map Search](https://github.com/anoopkcn/obsidian-reference-map/wiki/reference-map-search)
 - [Basic Settings and Descriptions](https://github.com/anoopkcn/obsidian-reference-map/wiki/basic-settings-and-descriptions)
 - [Integrating with Zotero or BibDesk](https://github.com/anoopkcn/obsidian-reference-map/wiki/integrating-with-zotero-or-bibdesk)
 - [Metadata Templates](https://github.com/anoopkcn/obsidian-reference-map/wiki/metadata-templates)
