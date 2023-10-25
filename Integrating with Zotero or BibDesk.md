@@ -34,7 +34,12 @@ You have to put the exported `.bib` file somewhere in your vault.
 2. Enable `Get References Using CiteKey` option
 3. Put the `CSL JSON` or `BibTeX` file you exported from Zotero or BibDesk. 
 
-**IMPORTANT: Path should be relative to your vault root**
+> [!IMPORTANT]  
+> Path should be relative to your vault root
+
+> [!NOTE]  
+> If you are using the `JSON` format then Zotero also exports a `JSON` files for each collection in your library. In order to optimize loading time of the plugin at the startup it is recommended to provide the path to the JSON file to a specific collection you want to use instead of using the whole library with unnecessary data. 
+
 
 A message(with red color) will be displayed if the file is not found. If the file is found, a success message will be displayed.
 
@@ -42,5 +47,5 @@ If you would like to enable a back link to Zotero, you can enable the `Hide or S
 
 If `Find CiteKey from ID` is enabled, Reference Map will try to find the citekey even if a different type of ID(DOI,URL,etc) is given in the markdown file. This will only work if the document is present in the Zotero library. This is kind of a reverse lookup.
 
-
-**IMPORTANT** - Index cards for a citekey can only be displayed for CSL JSON or BibTeX entries that has a DOI field associated with them. So make sure the reference you have in Zotero has a DOI field associated with it. If you don't have a DOI field, you can add it manually by clicking on the DOI at the info tab in Zotero.
+> [!IMPORTANT]  
+> Index cards for a citekey can only be displayed for CSL JSON or BibTeX entries that has a DOI field associated with them. So make sure the reference you have in Zotero has a DOI field associated with it. If you don't have a DOI field, you can add it manually by clicking on the DOI at the info tab in Zotero.
