@@ -1,6 +1,6 @@
 
 ## There are two ways to pull data from Zotero
-- [Pull directly from Zotero](#use-zotero-api)
+- [Pull directly from Zotero](#pull-directly-from-zotero)
 - [Export Zotero Library as CSL JSON file or BibTex file](#export-zotero-library-as-csl-json-file-or-bibtex-file)
 
 ## Pull directly from Zotero
