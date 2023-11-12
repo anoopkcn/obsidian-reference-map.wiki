@@ -15,10 +15,12 @@ After installation **enable the plugin**.
 
 - **Reference Map View** - View details of your references in the current document.
 - **Reference Map Search** - Search for references using keywords or DOI to create or insert details of the reference.
+- **Reference Map Graph** - Visualize the relationship between references and citations using Graph View.
 
 ## Documentation
 - [Basic Usage of Reference Map View](#basic-usage-of-reference-map-view) [Current Page]
 - [Basic Usage Reference Map Search](https://github.com/anoopkcn/obsidian-reference-map/wiki/reference-map-search)
+- [Basic Usage of Reference Map Graph](https://github.com/anoopkcn/obsidian-reference-map/wiki/reference-map-graph)
 - [Basic Settings and Descriptions](https://github.com/anoopkcn/obsidian-reference-map/wiki/basic-settings-and-descriptions)
 - [Integrating with Zotero or BibDesk](https://github.com/anoopkcn/obsidian-reference-map/wiki/integrating-with-zotero-or-bibdesk)
 - [Metadata Templates](https://github.com/anoopkcn/obsidian-reference-map/wiki/metadata-templates)
@@ -105,6 +107,8 @@ Index Cards 1,2 and 3 are result of the frontmatter keyword search.
 
 ## Additional Documentation
 **Search functionality and its descriptions in the [Basic Usage Reference Map Search](https://github.com/anoopkcn/obsidian-reference-map/wiki/reference-map-search) section**
+
+**Graph view and its descriptions in the [Basic Usage Graph view](https://github.com/anoopkcn/obsidian-reference-map/wiki/reference-map-graph) section**
 
 **Settings and descriptions of the plugin in the [Basic Settings and Descriptions](https://github.com/anoopkcn/obsidian-reference-map/wiki/basic-settings-and-descriptions) section**
 
