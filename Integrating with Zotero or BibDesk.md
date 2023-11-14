@@ -10,7 +10,7 @@ Reference Map will pull data from Zotero. You need a running instance of Zotero 
 *If you enable this option even if you have a Library file path set, Reference Map will use the Zotero data.*
 
 > [!IMPORTANT]  
-> If the option `Auto Detect Updates to Library` is turned OFF, any changes to the Library File(`.json` or `.bib``) require a manual refresh from the command palette. This option does not affect the `Pull directly from Zotero` option.
+> If the option `Auto Detect Updates to Library` is turned OFF, any changes to the Library File(`.json` or `.bib`) require a manual refresh from the command palette. This option does not affect the `Pull directly from Zotero` option.
 
 ## Library file path
 
