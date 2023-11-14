@@ -18,17 +18,16 @@ After installation **enable the plugin**.
 - **Reference Map Graph** - Visualize the relationship between references and citations using Graph View.
 
 ## Documentation
-- [Basic Usage of Reference Map View](#basic-usage-of-reference-map-view) [Current Page]
+- [Basic Usage of Reference Map Sidebar](#basic-usage-of-reference-map-sidebar) [Current Page]
 - [Basic Usage Reference Map Search](https://github.com/anoopkcn/obsidian-reference-map/wiki/reference-map-search)
 - [Basic Usage of Reference Map Graph](https://github.com/anoopkcn/obsidian-reference-map/wiki/reference-map-graph)
 - [Basic Settings and Descriptions](https://github.com/anoopkcn/obsidian-reference-map/wiki/basic-settings-and-descriptions)
 - [Integrating with Zotero or BibDesk](https://github.com/anoopkcn/obsidian-reference-map/wiki/integrating-with-zotero-or-bibdesk)
 - [Metadata Templates](https://github.com/anoopkcn/obsidian-reference-map/wiki/metadata-templates)
 - [Visual Customizations](https://github.com/anoopkcn/obsidian-reference-map/wiki/visual-customizations)
-- [Sample Workflow Using Obsidian Graph View](https://github.com/anoopkcn/obsidian-reference-map/wiki/sample-workflow-using-obsidian-graph-view)
 - [FAQ](https://github.com/anoopkcn/obsidian-reference-map/wiki/FAQ)
 
-## Basic Usage of Reference Map View
+## Basic Usage of Reference Map Sidebar
 If you enable the plugin you would see a scroll icon in the Obsidian ribbon panel. Clicking on it would open the Reference Map sidebar. The sidebar would be empty at first. You can add references to the sidebar by using the following methods:
 
 ### Adding a Static Reference
